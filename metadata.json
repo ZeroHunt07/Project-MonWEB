@@ -1,0 +1,6 @@
+{
+  "name": "DeskView — Live Remote Screen Monitor",
+  "description": "Simple, low-latency laptop screen monitoring from anywhere in the world with real-time WebRTC streaming and adaptive relay sync.",
+  "requestFramePermissions": ["display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
